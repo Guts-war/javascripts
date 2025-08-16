@@ -2,7 +2,7 @@ function carregar() {
     let msg = document.getElementById('hmsg')
     let imagem = document.getElementById('img')
     let data = new Date()
-    let horas = 2
+    let horas = data.getHours()
     msg.innerHTML = `<h3 style="font-family: monospace; font: x-lagu;">${horas}</h3>`
     
     if (horas >= 0 && horas < 6) {
